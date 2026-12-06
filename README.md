@@ -40,7 +40,7 @@ A Persian-first, bilingual (Persian / English) website that teaches programming 
 ### Run locally
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/kodestan.git
+git clone https://github.com/AidoMirzababaei/kodestan.git
 cd kodestan
 npm install
 npm run dev
@@ -90,8 +90,8 @@ kodestan/
 
 Designed and built by **Aida Mirzababaei**, a designer learning to program. This is my first full project, and feedback is welcome.
 
-- Email: your-email@example.com
-- GitHub: [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+- Email: aida.mirzababaei@gmail.com
+- GitHub: [@AidoMirzababaei](https://github.com/AidoMirzababaei)
 
 ## License
 
